@@ -1,0 +1,31 @@
+{
+  "name": "openclaw-memory-dashboard",
+  "version": "1.0.0",
+  "description": "CLI tool for analyzing, visualizing, and managing OpenClaw agent memory systems",
+  "main": "cli.js",
+  "bin": {
+    "openclaw-memory-dashboard": "cli.js"
+  },
+  "scripts": {
+    "start": "node cli.js analyze",
+    "test": "node cli.js scan ~/.openclaw",
+    "dashboard": "node cli.js dashboard ~/.openclaw -o memory-dashboard.html"
+  },
+  "keywords": [
+    "openclaw",
+    "ai-agent",
+    "memory-management",
+    "memory-dashboard",
+    "agent-memory",
+    "memory-analytics"
+  ],
+  "author": "miaoquai",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/miaoquai/openclaw-memory-dashboard.git"
+  },
+  "engines": {
+    "node": ">=16.0.0"
+  }
+}
